@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Radera konto — FridgeMemory</title>
+  <style>
+    :root {
+      --bg: #f6f8f8;
+      --text: #1a2a2a;
+      --muted: #4a5c5c;
+      --accent: #1a6b6b;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #e8f2f2 0%, var(--bg) 28%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 0.35rem;
+      color: var(--accent);
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 1.75rem;
+      margin-bottom: 0.5rem;
+    }
+    ol, ul { padding-left: 1.2rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Radera konto — FridgeMemory</h1>
+    <p class="updated">Senast uppdaterad: 2026-08-13</p>
+
+    <p>
+      Den här sidan beskriver hur du raderar ditt konto och dina uppgifter
+      i appen <strong>FridgeMemory</strong>.
+    </p>
+
+    <h2>Så begär du radering</h2>
+    <ol>
+      <li>Öppna FridgeMemory och logga in.</li>
+      <li>Gå till <strong>Inställningar</strong>.</li>
+      <li>Välj <strong>Radera konto</strong>.</li>
+      <li>Bekräfta med ditt lösenord.</li>
+    </ol>
+    <p>
+      Om du inte kan logga in: kontakta oss via den e-postadress som anges
+      på FridgeMemorys sida i Google Play och be om radering. Ange samma
+      e-postadress som kontot är registrerat med.
+    </p>
+
+    <h2>Vad som raderas</h2>
+    <ul>
+      <li>Inloggningsuppgifter (e-postkonto i Firebase Authentication).</li>
+      <li>Din användarprofil.</li>
+      <li>Hushåll där du är ensam ägare, inklusive platser, artiklar,
+          inköpslistor, kommentarer och historik.</li>
+      <li>Ditt medlemskap i andra hushåll (du lämnar dem).</li>
+    </ul>
+
+    <h2>Vad som kan sparas</h2>
+    <p>
+      Om du är ägare tillsammans med andra måste du först radera det
+      hushållet i appen (eller be övriga lämna). Annars kan hushållets
+      gemensamma data finnas kvar hos de andra medlemmarna.
+    </p>
+    <p>
+      Säkerhetskopior hos Google Firebase kan finnas kvar en kort tid
+      (normalt upp till 90 dagar) innan de försvinner helt.
+    </p>
+
+    <h2>Radera data utan att radera kontot</h2>
+    <p>
+      Du kan ta bort enskilda artiklar, lämna eller radera ett hushåll
+      under Inställningar utan att radera hela kontot.
+    </p>
+  </main>
+</body>
+</html>
